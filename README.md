@@ -43,3 +43,4 @@ The simplified personal About page was checked at 1440, 768, 390 and 320px width
 Scroll-aware navigation was verified on Work, About and Playground: downward-scroll collapse, upward-scroll reveal, persistent mobile logo, menu-open scroll protection, Escape/focus restoration and keyboard reveal. The 320px mobile menu fits without horizontal overflow. The desktop header changes shape without moving the document content. Project dialogs preserve their scroll position and the navigation's collapsed state; no JavaScript errors were reported.
 
 WorkBench was checked in headless Edge at 1440, 768, 390 and 320px for horizontal overflow, broken images, JavaScript errors, screen expansion, Escape dismissal, focus restoration, mobile navigation, homepage links and reduced motion.
+# Digital-Portfolio
