@@ -1,0 +1,43 @@
+/* Shared interactive portrait: Work and About. */
+.portrait-composition { width: min(100%, 320px); justify-self: end; }
+.portrait-puzzle { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); width: 100%; aspect-ratio: 5 / 6; }
+.portrait-tile { border: 0; color: var(--ink); font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; position: relative; min-width: 0; padding: 0; background: transparent; perspective: 700px; touch-action: manipulation; }
+.portrait-tile:focus-visible { outline-offset: -3px; z-index: 2; }
+.tile-inner { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 420ms cubic-bezier(.2,.65,.3,1); }
+.tile-front, .tile-back { position: absolute; inset: 0; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.tile-front { background: var(--soft-green); }
+.tile-front img { position: absolute; left: var(--image-left); top: var(--image-top); width: 400%; height: 400%; max-width: none; object-fit: cover; object-position: 50% 12%; pointer-events: none; }
+.tile-back { display: flex; align-items: center; justify-content: center; padding: 3px; color: var(--paper); background: var(--ink); transform: rotateY(180deg); font-size: clamp(11px, 1.08vw, 14px); font-weight: 500; letter-spacing: -.045em; }
+.portrait-tile:nth-child(3n) .tile-back { color: var(--ink); background: var(--green); }
+.portrait-tile:nth-child(4n) .tile-back { color: var(--ink); background: var(--soft-green); }
+.portrait-tile.is-flipped .tile-inner { transform: rotateY(180deg); }
+.portrait-caption { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 20px; font-size: 13px; }
+.portrait-hint { color: var(--secondary); font-size: 12px; }
+.portrait-hint > span { margin-left: 6px; }
+.asset-note { margin-top: 5px; color: var(--secondary); font-size: 12px; }
+.portrait-fallback { max-height: 320px; width: 100%; object-fit: contain; }
+html:not(.js) .portrait-puzzle { display: none; }
+@media (max-width: 1000px) {
+  .portrait-caption { flex-direction: column; align-items: start; gap: 2px; }
+  .tile-back { font-size: clamp(10px, 1.3vw, 13px); }
+}
+@media (max-width: 760px) {
+  .portrait-composition { width: min(100%, 280px); justify-self: center; }
+  .tile-back { font-size: 12px; }
+  .portrait-caption { flex-direction: row; align-items: center; gap: 10px; margin-top: 14px; font-size: 12px; }
+  .portrait-hint { font-size: 11px; }
+  .asset-note { font-size: 11px; }
+}
+@media (hover: none) {
+  .portrait-hint { font-size: 0; }
+  .portrait-hint::before { content: 'Tap to explore'; font-size: 12px; }
+  .portrait-hint > span { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile-inner { transform: none !important; transition: none !important; }
+  .tile-front, .tile-back { transform: none; backface-visibility: visible; }
+  .tile-back { visibility: hidden; }
+  .portrait-tile.is-flipped .tile-front { visibility: hidden; }
+  .portrait-tile.is-flipped .tile-back { visibility: visible; }
+}
+@media print { .portrait-hint, .asset-note { display: none; } }

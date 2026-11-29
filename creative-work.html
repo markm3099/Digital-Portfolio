@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F5F2">
+<link rel="icon" href="assets/images/mm-monogram.png" type="image/png">
+<title>Playground — Mark Morta</title>
+<meta name="description" content="Photography, graphic design, video, and front-end explorations by Mark Morta.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="site.js" defer></script>
+<script src="playground.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Mark Morta — Work homepage"><img src="assets/images/mm-monogram.png" width="166" height="95" alt="" fetchpriority="high"></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" hidden><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">Work</a>
+        <a class="nav-link is-current" href="creative-work.html" aria-current="page">Playground</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="connect-link mobile-connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a>
+      </div>
+      <div class="nav-actions">
+        <a class="connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a>
+        
+      </div>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="content-width archive-hero">
+      <a class="text-link" href="index.html#work"><span aria-hidden="true">←</span> Back to Selected Work</a>
+      <h1>Playground</h1>
+      <p>A collection of graphic design, video, websites, and photography.</p>
+    </div>
+    <section class="content-width archive-section" aria-labelledby="playground-title">
+      <div class="archive-toolbar">
+        <h2 id="playground-title">Projects</h2>
+        <div class="archive-controls" role="group" aria-label="Browse projects">
+          <button class="archive-filter" type="button" data-filter="all" aria-controls="archive-projects" aria-pressed="true" hidden>All</button>
+          <button class="archive-filter" type="button" data-filter="graphic-design" aria-controls="archive-projects" aria-pressed="false" hidden>Graphic Design</button>
+          <button class="archive-filter" type="button" data-filter="video" aria-controls="archive-projects" aria-pressed="false" hidden>Video</button>
+          <button class="archive-filter" type="button" data-filter="website" aria-controls="archive-projects" aria-pressed="false" hidden>Website</button>
+          <a class="archive-external" href="https://markgeraldmorta.myportfolio.com/work">Photography <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <p class="sr-only" id="archive-results" role="status"></p>
+      <div class="archive-grid" id="archive-projects">
+        <article class="archive-card" data-category="graphic-design" id="graphics">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-moodboards" aria-label="Show details for Moodboards" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/moodboards.png" width="1200" height="632" alt="Three moodboards for Belmont, a skilled trades app, and Green Leaf" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Graphic Design</p>
+                <h3>Moodboards</h3>
+                <p>Visual direction boards exploring typography, color, and mood for branding and UI concepts.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-moodboards">
+              <p class="archive-category">Graphic Design</p>
+              <h3>Moodboards</h3>
+              <p>These three boards explore different directions for Belmont, a skilled trades app, and Green Leaf. Belmont pairs warm restaurant photography with deep browns, the trades app explores cooler blues and practical icons, and Green Leaf uses leafy imagery and earthy greens. The boards bring typography, color, and interface elements together before layout work.</p>
+              <a class="archive-action" href="images-originals/moodboards.png">View Full Image <span aria-hidden="true">↗</span><span class="sr-only"> — Moodboards</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="video" id="motion">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-ai-interview" aria-label="Show details for Interview About AI" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/interview-jerome.png" width="1200" height="632" alt="Interview About AI project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Video</p>
+                <h3>Interview About AI</h3>
+                <p>A sit-down interview exploring perspectives on AI—shot, edited, and color-corrected.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-ai-interview">
+              <p class="archive-category">Video</p>
+              <h3>Interview About AI</h3>
+              <p>A sit-down interview about how people think about AI. I handled shooting, editing, and color correction. The format lets the interviewee’s perspective carry the piece through a straightforward conversation.</p>
+              <a class="archive-action" href="https://youtu.be/ujjZv_yP2tc">Watch Video <span aria-hidden="true">↗</span><span class="sr-only"> — Interview About AI</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="website" id="web">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-three-star" aria-label="Show details for Three Star Media" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/three-star-media-first-sem.png" width="1200" height="632" alt="Three Star Media project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Website</p>
+                <h3>Three Star Media</h3>
+                <p>A media company website built from scratch using semantic HTML and custom CSS layouts.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-three-star">
+              <p class="archive-category">Website</p>
+              <h3>Three Star Media</h3>
+              <p>I built this media company site using semantic HTML and custom CSS. The project was an exercise in turning a visual layout into a working website and organizing company information with a clear page structure.</p>
+              <a class="archive-action" href="https://markgerald30.github.io/final-project/">View Website <span aria-hidden="true">↗</span><span class="sr-only"> — Three Star Media</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="graphic-design">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-bear-illustration" aria-label="Show details for Bear and Beehive Illustration" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/apple-icon-design.png" width="1200" height="632" alt="Two colorful scenes of a bear and bees, plus a grayscale beehive study" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Graphic Design</p>
+                <h3>Bear and Beehive Illustration</h3>
+                <p>A character illustration study featuring a bear, bees, and a woodland setting.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-bear-illustration">
+              <p class="archive-category">Graphic Design</p>
+              <h3>Bear and Beehive Illustration</h3>
+              <p>Two colorful woodland scenes explore a bear and a swarm of bees. A separate black-and-white study shows the beehive shape on its own.</p>
+              <a class="archive-action" href="images-originals/apple-icon-design.png">View Full Image <span aria-hidden="true">↗</span><span class="sr-only"> — Bear and Beehive Illustration</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="video">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-working-student" aria-label="Show details for Interview: Working Student" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/interview-moulay.png" width="1200" height="632" alt="Interview: Working Student project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Video</p>
+                <h3>Interview: Working Student</h3>
+                <p>A short documentary-style interview on balancing work and school life as a student.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-working-student">
+              <p class="archive-category">Video</p>
+              <h3>Interview: Working Student</h3>
+              <p>This short documentary-style interview follows one student’s experience of balancing a job with school. It uses a personal conversation to show what that balance looks like in practice.</p>
+              <a class="archive-action" href="https://youtu.be/acf9JtzegxU">Watch Video <span aria-hidden="true">↗</span><span class="sr-only"> — Interview: Working Student</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="website">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-coffee-house" aria-label="Show details for My Coffee House" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/my-coffee-house-website.png" width="1200" height="632" alt="My Coffee House project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Website</p>
+                <h3>My Coffee House</h3>
+                <p>A coffee shop website with a responsive Bootstrap layout and custom branding components.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-coffee-house">
+              <p class="archive-category">Website</p>
+              <h3>My Coffee House</h3>
+              <p>This coffee shop website uses Bootstrap to organize the layout across screen sizes. I combined the framework’s responsive structure with custom branding to give the site a distinct coffee house identity.</p>
+              <a class="archive-action" href="https://markgerald30.github.io/mtm6201-midterm/">View Website <span aria-hidden="true">↗</span><span class="sr-only"> — My Coffee House</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="graphic-design">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-movie-poster" aria-label="Show details for Conceptual Movie Poster" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/movie-poster-design.png" width="1200" height="632" alt="Horror poster with a portrait and masked figure against a dark wooded backdrop" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Graphic Design</p>
+                <h3>Conceptual Movie Poster</h3>
+                <p>A cinematic poster concept built with photo compositing, type hierarchy, and color grading.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-movie-poster">
+              <p class="archive-category">Graphic Design</p>
+              <h3>Conceptual Movie Poster</h3>
+              <p>I composited a portrait, a masked figure, and a dark woodland setting into a horror poster. A red-black grade ties the images together, while distressed lettering leads the eye to the title.</p>
+              <a class="archive-action" href="images-originals/movie-poster-design.png">View Full Image <span aria-hidden="true">↗</span><span class="sr-only"> — Conceptual Movie Poster</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="video">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-foley" aria-label="Show details for Foley Sound, No Dialogue" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/foley-sound.png" width="1200" height="632" alt="Foley Sound, No Dialogue project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Video</p>
+                <h3>Foley Sound, No Dialogue</h3>
+                <p>A no-dialogue scene rebuilt entirely with recorded foley—footsteps, props, and ambience.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-foley">
+              <p class="archive-category">Video</p>
+              <h3>Foley Sound, No Dialogue</h3>
+              <p>I rebuilt the sound for a scene without dialogue using recorded footsteps, prop sounds, and ambience. The layers follow the movement in the shot and help establish where the action is taking place.</p>
+              <a class="archive-action" href="https://youtu.be/Dq1dBgXreo0">Watch Video <span aria-hidden="true">↗</span><span class="sr-only"> — Foley Sound, No Dialogue</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="website">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-green-leaf" aria-label="Show details for Green Leaf" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/green-leaf-website.png" width="1200" height="632" alt="Green Leaf project preview" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Website</p>
+                <h3>Green Leaf</h3>
+                <p>A vegetarian restaurant website translating a Figma design into a responsive HTML, CSS, and Bootstrap interface.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-green-leaf">
+              <p class="archive-category">Website</p>
+              <h3>Green Leaf</h3>
+              <p>I translated this vegetarian restaurant’s Figma design into a responsive site with HTML, CSS, and Bootstrap. The build carries the visual direction into a browser layout that adapts across screen sizes.</p>
+              <a class="archive-action" href="https://markgerald30.github.io/mtm6201-final/">View Website <span aria-hidden="true">↗</span><span class="sr-only"> — Green Leaf</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="archive-card" data-category="graphic-design">
+          <button class="archive-card-toggle" type="button" aria-expanded="false" aria-controls="details-photo-restoration" aria-label="Show details for Photo Restoration" hidden>Details</button>
+          <div class="archive-card-flipper">
+            <div class="archive-card-front">
+              <img src="images/photo-restoration.png" width="1200" height="632" alt="Three stages of a portrait restoration from damaged original through repair and colorization" loading="lazy" decoding="async">
+              <div class="archive-card-copy">
+                <p class="archive-category">Graphic Design</p>
+                <h3>Photo Restoration</h3>
+                <p>Restoring a damaged photograph—repairing tears, rebuilding texture, and recovering tone.</p>
+              </div>
+            </div>
+            <div class="archive-card-back" id="details-photo-restoration">
+              <p class="archive-category">Graphic Design</p>
+              <h3>Photo Restoration</h3>
+              <p>The three versions show the path from a torn photograph to a repaired portrait and a colorized finish. The middle version shows the cleanup and tonal restoration, while the final version restores color and adds detail to the clothing.</p>
+              <a class="archive-action" href="images-originals/photo-restoration.png">View Full Image <span aria-hidden="true">↗</span><span class="sr-only"> — Photo Restoration</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer content-width" id="contact">
+    <p>© <span data-year>2026</span> Mark Morta</p>
+    <ul class="social-links" aria-label="Social links"><li><a href="mailto:markgeraldmorta@gmail.com">Email <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/mark-morta">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/_mrkxpov/">Instagram <span aria-hidden="true">↗</span></a></li></ul>
+  </footer>
+  <dialog class="archive-image-dialog" id="archive-image-dialog" aria-labelledby="archive-image-title">
+    <div class="dialog-header">
+      <h2 id="archive-image-title"></h2>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Close image">×</button>
+    </div>
+    <img id="archive-full-image" alt="">
+  </dialog>
+</body></html>

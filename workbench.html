@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F5F2">
+  <title>WorkBench — Research &amp; Job-Posting UX · Mark Morta</title>
+  <meta name="description" content="A school team project exploring trust in skilled trades. Mark Morta’s research, journey-map explorations, and job-posting flow for WorkBench.">
+  <link rel="icon" href="assets/images/mm-monogram.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/workbench.css">
+  <script src="site.js" defer></script>
+  <script src="workbench.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Mark Morta — Work homepage"><img src="assets/images/mm-monogram.png" width="166" height="95" alt="" fetchpriority="high"></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" hidden><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link is-current" href="index.html" aria-current="location">Work</a>
+        <a class="nav-link" href="creative-work.html">Playground</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="connect-link mobile-connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a>
+      </div>
+      <div class="nav-actions"><a class="connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a></div>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="case-topline content-width"><a class="back-link" href="index.html#work"><span aria-hidden="true">←</span> All work</a><span>Product design / UI/UX · 2026</span></div>
+    <section class="case-intro content-width" aria-labelledby="case-title">
+      <div><p class="case-eyebrow">School project · Collaborative design</p><h1 id="case-title">WorkBench<span class="heading-period">.</span></h1></div>
+      <div class="case-intro-copy"><p class="case-deck">Helping clients describe the job and find the right trade.</p><p>WorkBench is a skilled trades platform designed for phones and tablets. I contributed desk research and designed the client’s job posting flow.</p></div>
+    </section>
+    <figure class="case-showcase content-width">
+      <a class="device device-tablet hero-tablet" href="assets/workbench/tablet-home.png" data-zoom data-caption="The tablet home lets clients browse trades and featured workers alongside the main navigation.">
+        <span class="device-screen"><img src="assets/workbench/tablet-home.png" width="1194" height="1024" alt="Expand the WorkBench tablet home with trade categories and featured workers" fetchpriority="high"></span>
+      </a>
+      <a class="device device-phone hero-phone" href="assets/workbench/job-review.png" data-zoom data-caption="The iPhone confirmation screen gives clients a chance to review or edit their job before posting.">
+        <span class="device-screen"><img src="assets/workbench/job-review.png" width="440" height="956" alt="Expand the job posting review screen in the iPhone mockup" fetchpriority="high"></span>
+      </a>
+      <figcaption class="showcase-caption">Client home on tablet and job review on iPhone</figcaption>
+    </figure>
+    <dl class="case-facts content-width">
+      <div><dt>My role</dt><dd>Research &amp; UX collaborator</dd></div>
+      <div><dt>My design focus</dt><dd>Posting a job</dd></div>
+      <div><dt>Timeline</dt><dd>January–April 2026</dd></div>
+      <div><dt>Team &amp; tools</dt><dd>4 collaborators · Figma &amp; Maze</dd></div>
+    </dl>
+    <div class="case-layout content-width">
+      <aside class="case-sidebar">
+        <nav aria-label="Case study sections">
+          <a href="#overview">Overview</a>
+          <a href="#research">Research</a>
+          <a href="#system">Design system</a>
+          <a href="#experience">The wider experience</a>
+          <a href="#posting">Posting a job</a>
+          <a href="#testing">Maze testing</a>
+        </nav>
+        <a class="source-link" href="https://www.figma.com/design/GLVFvO4HIPKy5bjhKnYUdT/UX-UI---WorkBench?node-id=3-16793">Explore Figma <span aria-hidden="true">↗</span></a>
+      </aside>
+      <div class="case-body">
+        <section class="case-section" id="overview" aria-labelledby="overview-title">
+          <p class="case-eyebrow">Overview</p>
+          <h2 id="overview-title">Hiring beyond word of mouth</h2>
+          <div class="overview-problem">
+            <span class="small-label">The problem</span>
+            <h3>Referrals leave gaps for clients and tradespeople</h3>
+            <p>Clients who rely on referrals have a limited pool of tradespeople to choose from and little information to compare their skills or past work. Newer tradespeople have fewer connections to help them get noticed. Even when there’s a match, a vague job request can leave the worker guessing about the scope, timing, or budget.</p>
+          </div>
+          <div class="overview-block">
+            <h3>The solution</h3>
+            <p>WorkBench is a phone and tablet prototype that brings worker discovery and job posting together. Clients can compare profiles, see recommendations, and post a job with a scope, budget, deadline, and list of required skills. Tradespeople can show their experience and see what a job calls for before deciding whether to pursue it.</p>
+          </div>
+          <div class="overview-block">
+            <h3>How we got there</h3>
+            <ol class="overview-process">
+              <li><a href="#research">Research</a><p>We used desk research, personas, and journey maps to explore how clients hire and how tradespeople find work.</p></li>
+              <li><a href="#system">Design system</a><p>We defined common components and patterns for the phone and tablet designs.</p></li>
+              <li><a href="#posting">Job-posting prototype</a><p>I designed three steps for describing the work, choosing skills, and reviewing the post.</p></li>
+              <li><a href="#testing">Maze testing</a><p>We observed where participants succeeded or got stuck while posting jobs, recommending workers, and filtering job listings.</p></li>
+            </ol>
+          </div>
+          <div class="overview-block">
+            <h3>My role</h3>
+            <p>I collaborated with Moulay, Berfin, and Lauren on this school project. I contributed desk research, persona work, and journey-map exploration, and designed the client’s job-posting flow.</p>
+          </div>
+        </section>
+        <section class="case-section" id="research" aria-labelledby="research-title">
+          <p class="case-eyebrow">Research</p><h2 id="research-title">What each side needs to know</h2>
+          <p>I started with online research and articles, then contributed to personas and journey maps to explore the experience from a user’s point of view. The team’s research materials considered trust, visibility, communication, and the practical demands of using an app around trade work.</p>
+          <div class="research-themes"><article><h3>Trust before hiring</h3><p>Clients need to see the skills and experience relevant to their job.</p></article><article><h3>Clarity before starting</h3><p>Tradespeople need to understand the scope, timeline, and budget before taking on work.</p></article><article><h3>Visibility beyond referrals</h3><p>Newer tradespeople need a place to show what they can do.</p></article></div>
+          <div class="exploration-note"><h3>Mapping the client’s journey</h3><p>My journey map followed a client from finding and comparing providers through booking and completing the work. It was one of three versions explored for the assignment. The team selected a different map.</p><a class="case-text-link" href="assets/workbench/journey-sarah.pdf">View my journey map (PDF) <span aria-hidden="true">↗</span></a></div>
+        </section>
+        <section class="case-section" id="system" aria-labelledby="system-title">
+          <p class="case-eyebrow">Design system</p>
+          <h2 id="system-title">Shared foundations for phone and tablet</h2>
+          <p>The team selected Moulay’s moodboard as the visual direction. We used a shared palette, type scale, buttons, inputs, cards, and navigation patterns so designs made by different teammates felt part of the same app.</p>
+          <div class="system-board">
+            <div class="palette">
+              <div class="swatch blue"><span>Primary blue</span><span>#1D5BA4</span></div>
+              <div class="swatch navy"><span>Navy</span><span>#142544</span></div>
+              <div class="swatch yellow"><span>Highlight</span><span>#FFB800</span></div>
+              <div class="swatch orange"><span>Emphasis</span><span>#D64910</span></div>
+            </div>
+            <div class="type-specimen"><span class="type-aa" aria-hidden="true">Aa</span><div><h3>SF Pro</h3><p>Type scale · 40 / 32 / 28 / 20 / 16 / 14 pt</p></div></div>
+          </div>
+          <a class="case-text-link" href="https://www.figma.com/design/GLVFvO4HIPKy5bjhKnYUdT/UX-UI---WorkBench?node-id=3-14208">Browse the design system in Figma <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="case-section" id="experience" aria-labelledby="experience-title">
+          <p class="case-eyebrow">The wider experience</p>
+          <h2 id="experience-title">WorkBench for clients and tradespeople</h2>
+          <p>Clients can browse trades, compare worker profiles, and keep track of jobs. Tradespeople can find new opportunities, message clients, and manage active projects.</p>
+          <div class="device-gallery experience-gallery">
+            <figure>
+              <a class="device device-phone" href="assets/workbench/client-home.png" data-zoom data-caption="Client home with trade categories, featured workers, and a Post a Job action."><span class="device-screen"><img src="assets/workbench/client-home.png" width="440" height="956" alt="Expand client home on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>Client home</h3></figcaption>
+            </figure>
+            <figure>
+              <a class="device device-phone" href="assets/workbench/provider-home.png" data-zoom data-caption="Provider dashboard with job discovery, active projects, and client messaging."><span class="device-screen"><img src="assets/workbench/provider-home.png" width="440" height="1558" alt="Expand the full provider dashboard on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>Provider dashboard</h3></figcaption>
+            </figure>
+            <figure>
+              <a class="device device-phone" href="assets/workbench/my-projects.png" data-zoom data-caption="Active projects with progress, deadlines, and client information."><span class="device-screen"><img src="assets/workbench/my-projects.png" width="440" height="1002" alt="Expand active projects on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>Active projects</h3></figcaption>
+            </figure>
+          </div>
+          <div class="experience-details">
+            <div><h3>Recommendations on worker profiles</h3><p>Vouch gives clients a way to recommend tradespeople after a job. Profiles also show ratings, relevant experience, and certifications.</p></div>
+            <div><h3>More room on tablet</h3><p>The tablet home keeps navigation on the side and shows more worker cards at once, so clients can scan their options in one view.</p></div>
+          </div>
+        </section>
+        <section class="case-section" id="posting" aria-labelledby="posting-title">
+          <p class="case-eyebrow">My design contribution</p>
+          <h2 id="posting-title">Posting a job in three steps</h2>
+          <p>I designed the flow to help clients turn a request into a work order a tradesperson can assess. The form gathers the scope first, then asks for the skills needed and gives clients a chance to check both before publishing.</p>
+          <div class="device-gallery flow-gallery">
+            <figure>
+              <a class="device device-phone" href="assets/workbench/post-job.png" data-zoom data-caption="Step 1. Describe the work, including scope, location, deadline, and budget."><span class="device-screen"><img src="assets/workbench/post-job.png" width="440" height="956" alt="Expand the work order form on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>1. Describe the work</h3><p>Enter the location, scope, deadline, and budget.</p></figcaption>
+            </figure>
+            <figure>
+              <a class="device device-phone" href="assets/workbench/job-skills.png" data-zoom data-caption="Step 2. Choose a suggested trade skill or add a custom one."><span class="device-screen"><img src="assets/workbench/job-skills.png" width="440" height="956" alt="Expand the skill selection screen on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>2. Add required skills</h3><p>Choose suggested trade skills or add a custom one.</p></figcaption>
+            </figure>
+            <figure>
+              <a class="device device-phone" href="assets/workbench/job-review.png" data-zoom data-caption="Step 3. Check the job summary, edit the details, or post the job."><span class="device-screen"><img src="assets/workbench/job-review.png" width="440" height="956" alt="Expand the job review screen on iPhone" loading="lazy"></span></a>
+              <figcaption><h3>3. Review and post</h3><p>Check the summary and correct details before posting.</p></figcaption>
+            </figure>
+          </div>
+          <a class="case-text-link" href="assets/workbench/lofi-post-job.png">View the early posting wireframe <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="case-section" id="testing" aria-labelledby="testing-title">
+          <p class="case-eyebrow">Maze testing</p>
+          <h2 id="testing-title">Where participants succeeded and where they got stuck</h2>
+          <p>In March 2026, our team ran three unmoderated Maze studies on the WorkBench prototype. Each study tested a specific task with a small group of participants.</p>
+          <article class="maze-feature" aria-labelledby="maze-posting-title">
+            <header><p class="small-label">Client mode · March 22, 2026</p><h3 id="maze-posting-title">Post a job</h3></header>
+            <dl class="maze-metrics">
+              <div><dt>Completed the task</dt><dd>7 of 7</dd></div>
+              <div><dt>Average task time</dt><dd>21.3 s</dd></div>
+              <div><dt>Maze misclick rate</dt><dd>33.3%</dd></div>
+            </dl>
+            <p>Six of seven participants identified where to post a job in the five-second test. During free exploration, some participants had trouble finding “Continue to Skills” or understanding where it would take them.</p>
+            <p>The report recommended making that button’s destination clearer. It also proposed photos and more flexible budget options to help clients describe the work.</p>
+          </article>
+          <div class="maze-studies">
+            <article><p class="small-label">Client mode · 6 participants</p><h3>Recommend a worker</h3><p class="study-result"><strong>5 of 6</strong> completed the Vouch task</p><p>Four of six selected “Recommend” as a more natural label. The report proposed clearer wording and letting clients identify what they valued, such as punctuality or expertise.</p></article>
+            <article><p class="small-label">Worker mode · 4 participants</p><h3>Find electrical work</h3><p class="study-result"><strong>2 of 4</strong> successfully filtered for electrical jobs</p><p>All four found where to start looking for work. Filtering had a 59.3% Maze misclick rate. The report recommended bringing keyword search forward and making active filters easier to see.</p></article>
+          </div>
+          <a class="case-text-link" href="https://www.figma.com/design/GLVFvO4HIPKy5bjhKnYUdT/UX-UI---WorkBench?node-id=2-2447">Read the Maze reports in Figma <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </div>
+    <nav class="case-bottom content-width" aria-label="Continue exploring"><a href="index.html#work">Explore more work <span aria-hidden="true">↗</span></a><a class="back-top" href="#top">Back to top ↑</a></nav>
+  </main>
+  <footer class="site-footer content-width" id="contact"><p>© <span data-year>2026</span> Mark Morta</p><ul class="social-links" aria-label="Social links"><li><a href="mailto:markgeraldmorta@gmail.com">Email <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/mark-morta">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/_mrkxpov/">Instagram <span aria-hidden="true">↗</span></a></li></ul></footer>
+  <dialog class="screen-dialog" id="screen-dialog" aria-labelledby="screen-caption"><div class="dialog-header"><p id="screen-caption"></p><button class="dialog-close" type="button" data-dialog-close aria-label="Close expanded screen" autofocus>×</button></div><img id="expanded-screen" alt=""></dialog>
+</body>
+</html>

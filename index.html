@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F5F2">
+  <meta name="description" content="Mark Morta is a UI/UX designer and creative developer based in Ottawa, Canada. Clean, thoughtful, engaging designs.">
+  <title>Mark Morta — UI/UX Designer & Creative Developer</title>
+  <link rel="icon" href="assets/images/mm-monogram.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400;450;500;550;600;650;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="css/portrait.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="site.js" defer></script>
+  <script src="portrait.js" defer></script>
+  <script src="homepage.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Mark Morta — Work homepage"><img src="assets/images/mm-monogram.png" width="166" height="95" alt="" fetchpriority="high"></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" hidden><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link is-current" href="index.html" aria-current="page">Work</a>
+        <a class="nav-link" href="creative-work.html">Playground</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="connect-link mobile-connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a>
+      </div>
+      <div class="nav-actions">
+        <a class="connect-link" href="mailto:markgeraldmorta@gmail.com">Let’s Connect</a>
+        
+      </div>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero content-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="introduction"><span class="intro-highlight">Hey, I’m Mark <span class="intro-dash">—</span><br class="intro-break"> UI/UX Designer &amp; Creative Developer.</span></p>
+        <h1 id="hero-title">Clean, thoughtful,<br class="desktop-break"> engaging designs<span class="heading-period">.</span></h1>
+        <p class="hero-description">Exploring the intersection of design, technology and visual storytelling to create meaningful digital experiences.</p>
+        <p class="hero-location"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M15.5 8.25c0 4-5.5 8-5.5 8s-5.5-4-5.5-8a5.5 5.5 0 1 1 11 0Z" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="8" r="1.75" stroke="currentColor" stroke-width="1.2"/></svg>Based in Ottawa, Canada.</p>
+      </div>
+      <figure class="portrait-composition" aria-label="Interactive portrait of Mark Morta">
+        <div class="portrait-puzzle" id="portrait-puzzle" role="group" aria-label="A few pieces of me" aria-describedby="portrait-instructions"></div>
+        <figcaption class="portrait-caption"><span>A few pieces of me.</span><span class="portrait-hint" aria-hidden="true">Hover to explore</span></figcaption>
+        <p class="sr-only" id="portrait-instructions">Hover over a piece to discover a word. On a touchscreen, tap to flip a piece and tap again to restore it. Use the arrow keys to move between pieces, and Enter or Space to flip one.</p>
+        <noscript><img class="portrait-fallback" src="images/about-me.png" width="1000" height="1500" alt="Mark Morta, smiling in a dark jacket"></noscript>
+      </figure>
+    </section>
+    <section class="selected-work content-width" id="work" aria-labelledby="work-title">
+      <div class="work-heading"><h2 id="work-title">Selected work</h2></div>
+      <div class="project-grid">
+        <article class="project">
+          <button class="project-trigger" type="button" data-project="workbench" aria-haspopup="dialog" aria-label="Preview WorkBench, Product Design and UI/UX">
+            <span class="project-cover cover-workbench has-workbench-screens"><span class="cover-label">Research / Job-posting UX</span><span class="cover-name">WorkBench<span class="cover-period">.</span></span><span class="cover-screen-group" aria-hidden="true"><img src="assets/workbench/post-job.png" width="440" height="956" alt="" loading="lazy"><img src="assets/workbench/job-review.png" width="440" height="956" alt="" loading="lazy"></span><span class="cover-status">A clearer brief. A better start to the job.</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
+            <span class="project-info"><span class="project-title">WorkBench</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Product Design / UI/UX <span class="project-year">2026</span></span></span>
+          </button>
+          <a class="project-case-study" href="workbench.html">Read case study <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project">
+          <button class="project-trigger" type="button" data-project="community-strides" aria-haspopup="dialog" aria-label="Preview Community Strides, Client Website and UI/UX">
+            <span class="project-cover cover-community"><span class="cover-label">Client website / UI/UX</span><span class="cover-name">Community<br>Strides<span class="cover-period">.</span></span><span class="cover-status">Approved website previews pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
+            <span class="project-info"><span class="project-title">Community Strides</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Client Website / UI/UX</span></span>
+          </button>
+        </article>
+        <article class="project">
+          <button class="project-trigger" type="button" data-project="belmont" aria-haspopup="dialog" aria-label="Preview Belmont, Website Redesign and UI/UX">
+            <span class="project-cover cover-belmont"><span class="cover-label">Website redesign / UI/UX</span><span class="cover-name">Belmont<span class="cover-period">.</span></span><span class="cover-status">Approved desktop and mobile exports pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
+            <span class="project-info"><span class="project-title">Belmont</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Website Redesign / UI/UX</span></span>
+          </button>
+        </article>
+        <article class="project">
+          <button class="project-trigger" type="button" data-project="second-cup" aria-haspopup="dialog" aria-label="Preview Second Cup, Motion Design">
+            <span class="project-cover cover-second-cup"><span class="cover-label">Motion design</span><span class="cover-name">Second Cup<span class="cover-period">.</span></span><span class="cover-status">Original animation excerpt pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
+            <span class="project-info"><span class="project-title">Second Cup</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Motion Design</span></span>
+          </button>
+        </article>
+      </div>
+      <noscript><p class="no-script-note">Enable JavaScript to explore the portrait and open project previews.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer content-width" id="contact">
+    <p>© <span data-year>2026</span> Mark Morta</p>
+    <ul class="social-links" aria-label="Social links"><li><a href="mailto:markgeraldmorta@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/mark-morta">LinkedIn</a></li><li><a href="https://www.instagram.com/_mrkxpov/">Instagram</a></li></ul>
+  </footer>
+  <dialog class="preview-dialog" id="project-preview" aria-labelledby="preview-title" aria-describedby="preview-description">
+    <div class="dialog-header"><span class="dialog-eyebrow">Project preview</span><button class="dialog-close" type="button" data-dialog-close autofocus aria-label="Close project preview"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
+    <div class="modal-media" id="preview-media"><span id="preview-media-name"></span><span class="modal-media-status" id="preview-media-status"></span></div>
+    <div class="preview-copy"><p class="preview-category" id="preview-category"></p><h2 id="preview-title"></h2><p class="preview-description" id="preview-description"></p><dl class="preview-facts"><div><dt>Role</dt><dd id="preview-role"></dd></div><div id="preview-year-row"><dt>When</dt><dd id="preview-year"></dd></div></dl><a class="case-study-link" id="case-study-link" hidden>Read Full Case Study <span aria-hidden="true">↗</span></a><button class="case-study-pending" id="case-study-pending" type="button" disabled>Read Full Case Study <span aria-hidden="true">↗</span></button><p class="case-study-note" id="case-study-note">The full case study is being prepared.</p></div>
+  </dialog>
+</body>
+</html>
