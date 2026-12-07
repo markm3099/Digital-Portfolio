@@ -51,22 +51,16 @@
   line-height: 1.4;
 }
 
-.second-cup-video {
-  display: grid;
-  place-content: center;
-  gap: 6px;
+.second-cup-video { max-width: 960px; margin: 0 auto 32px; }
+.second-cup-video video {
+  display: block;
+  width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
-  min-height: 140px;
-  padding: 18px;
-  margin-bottom: 32px;
   border-radius: 8px;
-  color: var(--second-cup-cream);
-  background: radial-gradient(ellipse at 50% 30%, var(--second-cup-green), #0d2b24);
-  text-align: center;
+  background: var(--second-cup-green);
 }
-
-.second-cup-video p { font: 400 clamp(21px, 4vw, 42px)/1.15 var(--font-display); }
-.second-cup-video span { color: rgb(250 240 223 / 78%); font-size: 13px; }
+.second-cup-video figcaption { margin-top: 8px; color: var(--secondary); font-size: 13px; }
 
 .second-cup-facts {
   display: grid;
