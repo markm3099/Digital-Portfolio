@@ -12,6 +12,32 @@ if (!portraitPuzzle) return;
 const portraitTiles = [];
 let activePortraitTile = null;
 let portraitResetTimer;
+let automaticFlipTimer;
+let automaticPortraitTile = null;
+let nextAutomaticTile = 0;
+let portraitHovered = false;
+let portraitFocused = false;
+let portraitVisible = false;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function stopAutomaticFlips() {
+  clearTimeout(automaticFlipTimer);
+  if (automaticPortraitTile) setPortraitTile(automaticPortraitTile, false);
+  automaticPortraitTile = null;
+}
+
+function startAutomaticFlips() {
+  stopAutomaticFlips();
+  if (reducedMotion.matches || document.hidden || !portraitVisible || portraitHovered || portraitFocused || document.querySelector('dialog[open]')) return;
+  automaticFlipTimer = setTimeout(() => {
+    automaticPortraitTile = portraitTiles[nextAutomaticTile];
+    // Visit all 16 pieces, moving across the portrait between reveals.
+    nextAutomaticTile = (nextAutomaticTile + 5) % portraitTiles.length;
+    setPortraitTile(automaticPortraitTile, true);
+    automaticFlipTimer = setTimeout(startAutomaticFlips, 2200);
+  }, 1200);
+}
+
 function setPortraitTile(tile, flipped) {
   if (flipped && activePortraitTile && activePortraitTile !== tile) {
     activePortraitTile.classList.remove('is-flipped');
@@ -71,8 +97,37 @@ portraitCells.forEach(([row, column], index) => {
   portraitPuzzle.append(tile);
 });
 
+portraitPuzzle.addEventListener('pointerenter', event => {
+  if (event.pointerType !== 'mouse') return;
+  portraitHovered = true;
+  stopAutomaticFlips();
+});
+portraitPuzzle.addEventListener('pointerleave', event => {
+  if (event.pointerType !== 'mouse') return;
+  portraitHovered = false;
+  startAutomaticFlips();
+});
+portraitPuzzle.addEventListener('focusin', () => {
+  portraitFocused = true;
+  stopAutomaticFlips();
+});
+portraitPuzzle.addEventListener('focusout', event => {
+  if (portraitPuzzle.contains(event.relatedTarget)) return;
+  portraitFocused = false;
+  startAutomaticFlips();
+});
+
+const portraitObserver = new IntersectionObserver(entries => {
+  portraitVisible = entries[0].isIntersecting;
+  startAutomaticFlips();
+}, { threshold: 0.2 });
+portraitObserver.observe(portraitPuzzle);
+document.addEventListener('visibilitychange', startAutomaticFlips);
+reducedMotion.addEventListener('change', startAutomaticFlips);
+document.addEventListener('close', startAutomaticFlips, true);
 
 document.addEventListener('portfolio:dialog-open', () => {
+  stopAutomaticFlips();
   clearTimeout(portraitResetTimer);
   if (activePortraitTile) setPortraitTile(activePortraitTile, false);
 });

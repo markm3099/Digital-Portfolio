@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="about-page">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/site.css">
   <script src="site.js" defer></script>
   <script src="portrait.js" defer></script>
+  <script src="about.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,7 +37,7 @@
   </header>
 
   <main id="main" tabindex="-1" class="about-content">
-    <section class="about-hero" aria-labelledby="about-title">
+    <section class="about-hero content-width" aria-labelledby="about-title">
       <div class="about-introduction">
         <h1 id="about-title">Hey, I'm Mark!</h1>
         <div class="about-copy">
@@ -48,54 +49,74 @@
       <figure class="portrait-composition" aria-label="Interactive portrait of Mark Morta">
         <div class="portrait-puzzle" id="portrait-puzzle" role="group" aria-label="A few pieces of me" aria-describedby="portrait-instructions"></div>
         <figcaption class="portrait-caption"><span>A few pieces of me.</span><span class="portrait-hint" aria-hidden="true">Hover to explore <span>↗</span></span></figcaption>
-        <p class="asset-note">Temporary portrait · new photograph to come</p>
-        <p class="sr-only" id="portrait-instructions">Hover over a piece to discover a word. On a touchscreen, tap to flip a piece and tap again to restore it. Use the arrow keys to move between pieces, and Enter or Space to flip one.</p>
+        <p class="sr-only" id="portrait-instructions">Pieces automatically flip to reveal words, unless you prefer reduced motion. Hover over a piece to explore and pause automatic flipping. On a touchscreen, tap to flip a piece and tap again to restore it. Use the arrow keys to move between pieces, and Enter or Space to flip one. Automatic flipping pauses while a piece has keyboard focus.</p>
         <noscript><img class="portrait-fallback" src="images/about-me.png" width="1000" height="1500" alt="Mark Morta, smiling in a dark jacket"></noscript>
       </figure>
     </section>
-    <section class="personal-gallery" aria-labelledby="personal-gallery-title">
+    <section class="personal-gallery content-width" aria-labelledby="personal-gallery-title">
       <h2 id="personal-gallery-title">Life outside the screen.</h2>
       <div class="personal-photo-grid">
-        <!-- Replace each placeholder div with an img using loading="lazy" and descriptive alt text. Images keep their natural proportions. -->
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-portrait" role="img" aria-label="Portrait photo placeholder for Behind the lens"><span>Photo placeholder</span></div>
+          <img src="assets/about/locked-in-camera-480.webp" srcset="assets/about/locked-in-camera-480.webp 480w, assets/about/locked-in-camera-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1440" alt="Mark checking the camera beside a tennis court" loading="lazy" decoding="async">
           <figcaption>Behind the lens</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-landscape" role="img" aria-label="Landscape photo placeholder for On the trail"><span>Photo placeholder</span></div>
-          <figcaption>On the trail</figcaption>
+          <video src="assets/about/capture-in-the-moment.mp4" poster="assets/about/capture-in-the-moment-poster.webp" width="720" height="1280" controls muted playsinline preload="none" aria-labelledby="capture-caption"></video>
+          <figcaption id="capture-caption">Capturing the moment</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-landscape" role="img" aria-label="Landscape photo placeholder for Side quests"><span>Photo placeholder</span></div>
-          <figcaption>Side quests</figcaption>
+          <img src="assets/about/creatives-event-480.webp" srcset="assets/about/creatives-event-480.webp 480w, assets/about/creatives-event-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1280" alt="An audience watching a talk in a room lit blue and purple" loading="lazy" decoding="async">
+          <figcaption>At a creative event</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-portrait" role="img" aria-label="Portrait photo placeholder for Training days"><span>Photo placeholder</span></div>
-          <figcaption>Training days</figcaption>
+          <img src="assets/about/group-meeting-480.webp" srcset="assets/about/group-meeting-480.webp 480w, assets/about/group-meeting-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1280" alt="A group chatting at café tables beneath hanging lights" loading="lazy" decoding="async">
+          <figcaption>Group meetup</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-portrait" role="img" aria-label="Portrait photo placeholder for Little moments"><span>Photo placeholder</span></div>
-          <figcaption>Little moments</figcaption>
+          <img src="assets/about/locked-in-480.webp" srcset="assets/about/locked-in-480.webp 480w, assets/about/locked-in-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1449" alt="Mark working at a laptop covered in stickers" loading="lazy" decoding="async">
+          <figcaption>Locked in</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-landscape" role="img" aria-label="Landscape photo placeholder for A change of scenery"><span>Photo placeholder</span></div>
-          <figcaption>A change of scenery</figcaption>
+          <img src="assets/about/just-me-480.webp" srcset="assets/about/just-me-480.webp 480w, assets/about/just-me-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1280" alt="Mark resting on a couch in a patch of golden sunlight" loading="lazy" decoding="async">
+          <figcaption>Just me</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-landscape" role="img" aria-label="Landscape photo placeholder for After hours"><span>Photo placeholder</span></div>
-          <figcaption>After hours</figcaption>
+          <img src="assets/about/favorite-manga-panel-480.webp" srcset="assets/about/favorite-manga-panel-480.webp 480w, assets/about/favorite-manga-panel-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1706" alt="Black-and-white manga panels showing two characters in conversation" loading="lazy" decoding="async">
+          <figcaption>A favorite manga panel</figcaption>
         </figure>
         <figure class="personal-photo">
-          <div class="photo-placeholder photo-portrait" role="img" aria-label="Portrait photo placeholder for Out for a run"><span>Photo placeholder</span></div>
-          <figcaption>Out for a run</figcaption>
+          <img src="assets/about/favorite-view-in-summer-480.webp" srcset="assets/about/favorite-view-in-summer-480.webp 480w, assets/about/favorite-view-in-summer-960.webp 960w" sizes="(max-width: 760px) calc((100vw - 56px) / 2), (max-width: 1000px) calc((100vw - 104px) / 3), (max-width: 1296px) calc((100vw - 168px) / 4), 282px" width="960" height="1707" alt="A view above the rooftops and treetops under a bright blue summer sky" loading="lazy" decoding="async">
+          <figcaption>My favorite summer view</figcaption>
+        </figure>
+        <figure class="personal-photo">
+          <video src="assets/about/taking-break-sunset.mp4" poster="assets/about/taking-break-sunset-poster.webp" width="720" height="1280" controls muted playsinline preload="none" aria-labelledby="sunset-caption"></video>
+          <figcaption id="sunset-caption">A sunset break</figcaption>
+        </figure>
+        <figure class="personal-photo">
+          <video src="assets/about/running.mp4" poster="assets/about/running-poster.webp" width="720" height="1280" controls muted playsinline preload="none" aria-labelledby="running-caption"></video>
+          <figcaption id="running-caption">Out for a run</figcaption>
         </figure>
       </div>
     </section>
+    <div class="connect-slider">
+      <a class="connect-slider-link" href="mailto:markgeraldmorta@gmail.com" aria-label="Lets connect">
+        <span class="connect-slider-track" aria-hidden="true">
+          <span class="connect-slider-sequence">
+            <span>Lets connect</span>
+            <span class="connect-slider-sparkle"></span>
+            <span>Talk design</span>
+            <span class="connect-slider-sparkle"></span>
+            <span>Make something together</span>
+            <span class="connect-slider-sparkle connect-slider-repeat-sparkle"></span>
+          </span>
+        </span>
+      </a>
+    </div>
   </main>
 
   <footer class="site-footer content-width" id="contact">
     <p>© <span data-year>2026</span> Mark Morta</p>
-    <ul class="social-links" aria-label="Social links"><li><a href="mailto:markgeraldmorta@gmail.com">Email <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/mark-morta">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/_mrkxpov/">Instagram <span aria-hidden="true">↗</span></a></li></ul>
+    <ul class="social-links" aria-label="Social links"><li><a href="mailto:markgeraldmorta@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/mark-morta">LinkedIn</a></li><li><a href="https://www.instagram.com/_mrkxpov/">Instagram</a></li></ul>
   </footer>
 </body>
 </html>

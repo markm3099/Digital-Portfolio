@@ -1006,6 +1006,9 @@ a:hover>span[aria-hidden],summary:hover span {
 }
 .archive-card-back .archive-category { margin-top:0; }
 .archive-card-back > p:not(.archive-category) { color:var(--color-ink); }
+.archive-card-back > .project-tools {
+  margin-top:14px;
+}
 .archive-card-toggle,.archive-action {
   display:inline-flex;
   align-items:center;

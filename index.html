@@ -11,10 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400;450;500;550;600;650;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/homepage.css">
-  <link rel="stylesheet" href="css/portrait.css">
   <link rel="stylesheet" href="css/site.css">
   <script src="site.js" defer></script>
-  <script src="portrait.js" defer></script>
   <script src="homepage.js" defer></script>
 </head>
 <body id="top">
@@ -43,43 +41,126 @@
         <p class="hero-description">Exploring the intersection of design, technology and visual storytelling to create meaningful digital experiences.</p>
         <p class="hero-location"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M15.5 8.25c0 4-5.5 8-5.5 8s-5.5-4-5.5-8a5.5 5.5 0 1 1 11 0Z" stroke="currentColor" stroke-width="1.2"/><circle cx="10" cy="8" r="1.75" stroke="currentColor" stroke-width="1.2"/></svg>Based in Ottawa, Canada.</p>
       </div>
-      <figure class="portrait-composition" aria-label="Interactive portrait of Mark Morta">
-        <div class="portrait-puzzle" id="portrait-puzzle" role="group" aria-label="A few pieces of me" aria-describedby="portrait-instructions"></div>
-        <figcaption class="portrait-caption"><span>A few pieces of me.</span><span class="portrait-hint" aria-hidden="true">Hover to explore</span></figcaption>
-        <p class="sr-only" id="portrait-instructions">Hover over a piece to discover a word. On a touchscreen, tap to flip a piece and tap again to restore it. Use the arrow keys to move between pieces, and Enter or Space to flip one.</p>
-        <noscript><img class="portrait-fallback" src="images/about-me.png" width="1000" height="1500" alt="Mark Morta, smiling in a dark jacket"></noscript>
+      <figure class="hero-tools">
+        <div class="tool-stage" id="tool-stage" aria-hidden="true">
+          <div class="tool-motion">
+            <img class="tool-mark tool-mark-medium is-current" data-name="Figma" src="assets/images/tools/figma.png" alt="" fetchpriority="high">
+            <img class="tool-mark tool-mark-large" data-name="Adobe Illustrator" src="images-originals/illustrator-icon.png" alt="">
+            <img class="tool-mark tool-mark-small" data-name="Adobe After Effects" src="images-originals/after-effects-icon.png" alt="">
+            <img class="tool-mark tool-mark-wide" data-name="Canva" src="images-originals/canva-icon.png" alt="">
+            <img class="tool-mark tool-mark-medium" data-name="Adobe Photoshop" src="images-originals/photoshop-icon.png" alt="">
+            <img class="tool-mark tool-mark-large" data-name="Visual Studio Code" src="images-originals/vs_code-icon.png" alt="">
+            <img class="tool-mark tool-mark-small" data-name="Maze" src="assets/images/maze-icon.png" alt="">
+            <img class="tool-mark tool-mark-large" data-name="DaVinci Resolve" src="assets/images/tools/davinci-resolve.png" alt="">
+            <img class="tool-mark tool-mark-medium" data-name="Adobe Premiere Pro" src="images-originals/premiere_pro-icon.png" alt="">
+            <img class="tool-mark tool-mark-small" data-name="Cursor" src="images-originals/Cursor-icon.png" alt="">
+            <img class="tool-mark tool-mark-medium" data-name="HTML5" src="images-originals/html_5-icon.png" alt="">
+            <img class="tool-mark tool-mark-large" data-name="CSS3" src="images-originals/css_5-icon.png" alt="">
+            <img class="tool-mark tool-mark-small" data-name="Bootstrap" src="assets/images/bootstrap-icon.svg" alt="">
+            <img class="tool-mark tool-mark-large" data-name="CapCut" src="images-originals/Capcut-icon.png" alt="">
+            <img class="tool-mark tool-mark-medium" data-name="Adobe Audition" src="images-originals/audition-icon.png" alt="">
+            <img class="tool-mark tool-mark-large" data-name="Microsoft PowerPoint" src="assets/images/tools/powerpoint.png" alt="">
+            <img class="tool-mark tool-mark-small" data-name="Microsoft Excel" src="assets/images/tools/excel.png" alt="">
+            <img class="tool-mark tool-mark-medium" data-name="Microsoft Word" src="assets/images/tools/word.png" alt="">
+          </div>
+        </div>
+        <figcaption class="tool-caption">
+          <span>Tools I use</span>
+          <span class="tool-name">Figma</span>
+          <span class="sr-only tool-announcement" role="status"></span>
+          <button class="tool-playback" type="button" aria-label="Pause tool animation" hidden><span aria-hidden="true"></span></button>
+          <button class="tool-next" type="button" aria-label="Show next tool" hidden><span aria-hidden="true">→</span></button>
+        </figcaption>
       </figure>
     </section>
     <section class="selected-work content-width" id="work" aria-labelledby="work-title">
       <div class="work-heading"><h2 id="work-title">Selected work</h2></div>
       <div class="project-grid">
-        <article class="project">
-          <button class="project-trigger" type="button" data-project="workbench" aria-haspopup="dialog" aria-label="Preview WorkBench, Product Design and UI/UX">
-            <span class="project-cover cover-workbench has-workbench-screens"><span class="cover-label">Research / Job-posting UX</span><span class="cover-name">WorkBench<span class="cover-period">.</span></span><span class="cover-screen-group" aria-hidden="true"><img src="assets/workbench/post-job.png" width="440" height="956" alt="" loading="lazy"><img src="assets/workbench/job-review.png" width="440" height="956" alt="" loading="lazy"></span><span class="cover-status">A clearer brief. A better start to the job.</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
-            <span class="project-info"><span class="project-title">WorkBench</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Product Design / UI/UX <span class="project-year">2026</span></span></span>
-          </button>
-          <a class="project-case-study" href="workbench.html">Read case study <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project">
+        <article class="project animated-project">
           <button class="project-trigger" type="button" data-project="community-strides" aria-haspopup="dialog" aria-label="Preview Community Strides, Client Website and UI/UX">
-            <span class="project-cover cover-community"><span class="cover-label">Client website / UI/UX</span><span class="cover-name">Community<br>Strides<span class="cover-period">.</span></span><span class="cover-status">Approved website previews pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
-            <span class="project-info"><span class="project-title">Community Strides</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Client Website / UI/UX</span></span>
+            <span class="project-cover cover-community community-thumbnail" id="community-thumbnail">
+              <span class="community-site" aria-hidden="true">
+                <img class="community-home-scroll" src="assets/community-strides/home-final.webp" width="1440" height="5801" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="community-logo-stage" aria-hidden="true">
+                <img class="community-logo-mark" src="assets/community-strides/logo-mark-blue.png" width="667" height="569" alt="" loading="lazy" decoding="async">
+                <img class="community-logo-lockup" src="assets/community-strides/logo-lockup.png" width="1300" height="386" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span>
+            </span>
+            <span class="project-info"><span class="project-title">Community Strides</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Client Website / UI/UX <span class="project-year">2026</span></span></span>
           </button>
+          <button class="project-playback" type="button" aria-controls="community-thumbnail" aria-label="Pause Community Strides animation" hidden><span aria-hidden="true"></span></button>
+          <a class="project-case-study" href="community-strides.html">Read case study<span class="sr-only"> for Community Strides</span> <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="project">
-          <button class="project-trigger" type="button" data-project="belmont" aria-haspopup="dialog" aria-label="Preview Belmont, Website Redesign and UI/UX">
-            <span class="project-cover cover-belmont"><span class="cover-label">Website redesign / UI/UX</span><span class="cover-name">Belmont<span class="cover-period">.</span></span><span class="cover-status">Approved desktop and mobile exports pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
-            <span class="project-info"><span class="project-title">Belmont</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Website Redesign / UI/UX</span></span>
-          </button>
-        </article>
-        <article class="project">
+        <article class="project animated-project">
           <button class="project-trigger" type="button" data-project="second-cup" aria-haspopup="dialog" aria-label="Preview Second Cup, Motion Design">
-            <span class="project-cover cover-second-cup"><span class="cover-label">Motion design</span><span class="cover-name">Second Cup<span class="cover-period">.</span></span><span class="cover-status">Original animation excerpt pending</span><span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span></span>
+            <span class="project-cover cover-second-cup second-cup-thumbnail" id="second-cup-thumbnail">
+              <video src="assets/second-cup/thumbnail-motion.mp4" poster="assets/second-cup/thumbnail-poster.webp" width="960" height="600" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span>
+            </span>
             <span class="project-info"><span class="project-title">Second Cup</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Motion Design</span></span>
           </button>
+          <button class="project-playback" type="button" aria-controls="second-cup-thumbnail" aria-label="Pause Second Cup animation" hidden><span aria-hidden="true"></span></button>
+          <a class="project-case-study" href="second-cup.html">Read case study<span class="sr-only"> for Second Cup</span> <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project animated-project">
+          <button class="project-trigger" type="button" data-project="workbench" aria-haspopup="dialog" aria-label="Preview WorkBench, Product Design and UI/UX">
+            <span class="project-cover cover-workbench workbench-thumbnail" id="workbench-thumbnail">
+              <span class="workbench-opening-light" aria-hidden="true"></span>
+              <img class="workbench-lockup" src="images/workbench-logo2.png" width="224" height="59" alt="" loading="lazy">
+              <img class="workbench-phone" src="images/mobile-workbench-login.png" width="564" height="1176" alt="" loading="lazy">
+              <span class="workbench-tablet" aria-hidden="true">
+                <span class="workbench-frame workbench-frame-login">
+                  <img src="images/tablet-workbench-login.png" width="1644" height="1186" alt="" loading="lazy">
+                  <span class="workbench-touch"></span>
+                </span>
+                <span class="workbench-frame workbench-frame-home">
+                  <img src="images/tablet-workbench-home.png" width="1635" height="1188" alt="" loading="lazy">
+                  <span class="workbench-touch"></span>
+                </span>
+                <span class="workbench-frame workbench-frame-brief">
+                  <img src="images/workbench-createjob.png" width="1636" height="1188" alt="" loading="lazy">
+                  <span class="workbench-touch"></span>
+                </span>
+                <span class="workbench-frame workbench-frame-skills">
+                  <img src="images/tablet-workbench-requirements.png" width="1633" height="1186" alt="" loading="lazy">
+                  <span class="workbench-touch"></span>
+                </span>
+                <span class="workbench-frame workbench-frame-review">
+                  <img src="images/tablet-workbench-review.png" width="1629" height="1177" alt="" loading="lazy">
+                  <span class="workbench-touch"></span>
+                </span>
+                <span class="workbench-frame workbench-frame-posted">
+                  <img src="images/tablet-workbench-confirmation.png" width="1627" height="1179" alt="" loading="lazy">
+                </span>
+              </span>
+              <span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span>
+            </span>
+            <span class="project-info"><span class="project-title">WorkBench</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Product Design / UI/UX <span class="project-year">2026</span></span></span>
+          </button>
+          <button class="project-playback" type="button" aria-controls="workbench-thumbnail" aria-label="Pause WorkBench animation" hidden><span aria-hidden="true"></span></button>
+          <a class="project-case-study" href="workbench.html">Read case study <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project animated-project">
+          <button class="project-trigger" type="button" data-project="belmont" aria-haspopup="dialog" aria-label="Preview The Belmont, Website Redesign and UI/UX">
+            <span class="project-cover cover-belmont belmont-thumbnail" id="belmont-thumbnail">
+              <span class="belmont-opening-screen" aria-hidden="true">
+                <img src="assets/belmont/home-cover.webp" width="1449" height="1050" alt="" loading="lazy">
+                <span class="belmont-opening-sweep"></span>
+                <span class="belmont-opening-slate">
+                  <span class="belmont-opening-label"><span>THE BELMONT</span></span>
+                </span>
+              </span>
+              <span class="preview-cue">Quick preview <span aria-hidden="true">↗</span></span>
+            </span>
+            <span class="project-info"><span class="project-title">The Belmont</span><span class="project-arrow" aria-hidden="true">↗</span><span class="project-category">Website Redesign / UI/UX <span class="project-year">2026</span></span></span>
+          </button>
+          <button class="project-playback belmont-playback" type="button" aria-controls="belmont-thumbnail" aria-label="Pause The Belmont animation" hidden><span aria-hidden="true"></span></button>
+          <a class="project-case-study" href="belmont.html">Read case study<span class="sr-only"> for The Belmont</span> <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <noscript><p class="no-script-note">Enable JavaScript to explore the portrait and open project previews.</p></noscript>
+      <noscript><p class="no-script-note">Enable JavaScript to open project previews.</p></noscript>
     </section>
   </main>
   <footer class="site-footer content-width" id="contact">
@@ -89,7 +170,19 @@
   <dialog class="preview-dialog" id="project-preview" aria-labelledby="preview-title" aria-describedby="preview-description">
     <div class="dialog-header"><span class="dialog-eyebrow">Project preview</span><button class="dialog-close" type="button" data-dialog-close autofocus aria-label="Close project preview"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
     <div class="modal-media" id="preview-media"><span id="preview-media-name"></span><span class="modal-media-status" id="preview-media-status"></span></div>
-    <div class="preview-copy"><p class="preview-category" id="preview-category"></p><h2 id="preview-title"></h2><p class="preview-description" id="preview-description"></p><dl class="preview-facts"><div><dt>Role</dt><dd id="preview-role"></dd></div><div id="preview-year-row"><dt>When</dt><dd id="preview-year"></dd></div></dl><a class="case-study-link" id="case-study-link" hidden>Read Full Case Study <span aria-hidden="true">↗</span></a><button class="case-study-pending" id="case-study-pending" type="button" disabled>Read Full Case Study <span aria-hidden="true">↗</span></button><p class="case-study-note" id="case-study-note">The full case study is being prepared.</p></div>
+    <div class="preview-copy">
+      <p class="preview-category" id="preview-category"></p>
+      <h2 id="preview-title"></h2>
+      <p class="preview-description" id="preview-description"></p>
+      <dl class="preview-tools">
+        <dt>Tools</dt>
+        <dd><ul class="project-tools" id="preview-tool-icons" role="list" aria-label="Tools used"></ul></dd>
+      </dl>
+      <dl class="preview-facts"><div><dt>Role</dt><dd id="preview-role"></dd></div><div id="preview-year-row"><dt>When</dt><dd id="preview-year"></dd></div></dl>
+      <a class="case-study-link" id="case-study-link" hidden>Read Full Case Study <span aria-hidden="true">↗</span></a>
+      <button class="case-study-pending" id="case-study-pending" type="button" disabled>Read Full Case Study <span aria-hidden="true">↗</span></button>
+      <p class="case-study-note" id="case-study-note">The full case study is being prepared.</p>
+    </div>
   </dialog>
 </body>
 </html>

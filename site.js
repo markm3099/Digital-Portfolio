@@ -177,6 +177,24 @@
       resetScrollTracking();
     });
   });
+  const screenDialog = document.querySelector('#screen-dialog');
+  if (screenDialog) {
+    const expanded = screenDialog.querySelector('#expanded-screen');
+    const caption = screenDialog.querySelector('#screen-caption');
+    document.querySelectorAll('a[data-zoom]').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const source = link.querySelector('img');
+        expanded.src = link.href;
+        expanded.alt = source.alt;
+        expanded.classList.toggle('is-long', Number(source.getAttribute('height')) > 1100);
+        caption.textContent = link.dataset.caption;
+        openDialog(screenDialog, link);
+        screenDialog.querySelector('[data-screen-scroll]')?.scrollTo(0, 0);
+      });
+    });
+  }
   // Preserve links to the former homepage About section.
   if (window.location.hash === '#about' && !window.location.pathname.endsWith('/about.html')) window.location.replace('about.html');
   document.querySelectorAll('[data-year]').forEach(element => { element.textContent = new Date().getFullYear(); });

@@ -3,7 +3,7 @@
 .portrait-puzzle { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); width: 100%; aspect-ratio: 5 / 6; }
 .portrait-tile { border: 0; color: var(--ink); font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; position: relative; min-width: 0; padding: 0; background: transparent; perspective: 700px; touch-action: manipulation; }
 .portrait-tile:focus-visible { outline-offset: -3px; z-index: 2; }
-.tile-inner { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 420ms cubic-bezier(.2,.65,.3,1); }
+.tile-inner { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform 350ms cubic-bezier(.2,.65,.3,1); }
 .tile-front, .tile-back { position: absolute; inset: 0; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .tile-front { background: var(--soft-green); }
 .tile-front img { position: absolute; left: var(--image-left); top: var(--image-top); width: 400%; height: 400%; max-width: none; object-fit: cover; object-position: 50% 12%; pointer-events: none; }
@@ -14,7 +14,6 @@
 .portrait-caption { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 20px; font-size: 13px; }
 .portrait-hint { color: var(--secondary); font-size: 12px; }
 .portrait-hint > span { margin-left: 6px; }
-.asset-note { margin-top: 5px; color: var(--secondary); font-size: 12px; }
 .portrait-fallback { max-height: 320px; width: 100%; object-fit: contain; }
 html:not(.js) .portrait-puzzle { display: none; }
 @media (max-width: 1000px) {
@@ -26,7 +25,6 @@ html:not(.js) .portrait-puzzle { display: none; }
   .tile-back { font-size: 12px; }
   .portrait-caption { flex-direction: row; align-items: center; gap: 10px; margin-top: 14px; font-size: 12px; }
   .portrait-hint { font-size: 11px; }
-  .asset-note { font-size: 11px; }
 }
 @media (hover: none) {
   .portrait-hint { font-size: 0; }
@@ -40,4 +38,4 @@ html:not(.js) .portrait-puzzle { display: none; }
   .portrait-tile.is-flipped .tile-front { visibility: hidden; }
   .portrait-tile.is-flipped .tile-back { visibility: visible; }
 }
-@media print { .portrait-hint, .asset-note { display: none; } }
+@media print { .portrait-hint { display: none; } }

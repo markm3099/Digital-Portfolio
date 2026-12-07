@@ -1,0 +1,312 @@
+.belmont-case {
+  --belmont-cream: #fff1e1;
+  --belmont-gold: #d99c52;
+  --belmont-orange: #bf4d0b;
+  --belmont-brown: #5a341c;
+  --belmont-espresso: #2e1a0f;
+  --case-sidebar-accent: var(--belmont-orange);
+}
+
+.belmont-topline,
+.belmont-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.belmont-topline {
+  padding-top: 38px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.belmont-topline a,
+.belmont-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.belmont-topline a { color: var(--ink); }
+.belmont-topline a:hover,
+.belmont-bottom a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.belmont-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 30px;
+  padding-block: 14px 38px;
+}
+
+.belmont-intro h1 {
+  font: 400 clamp(52px, 8.5vw, 120px)/.97 var(--font-display);
+  letter-spacing: -.045em;
+}
+
+.belmont-intro h1 span { color: var(--belmont-orange); }
+.belmont-intro p {
+  max-width: 38ch;
+  padding-bottom: 3px;
+  color: var(--belmont-espresso);
+  font-size: clamp(17px, 1.7vw, 23px);
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+
+.belmont-showcase { margin-inline: auto; }
+.belmont-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 22%);
+  align-items: end;
+  padding: clamp(21px, 4vw, 62px) clamp(22px, 6.5vw, 100px);
+  border: 1px solid rgb(90 52 28 / 12%);
+  border-radius: 8px;
+  background: radial-gradient(ellipse at 45% 0%, #fff6e9 8%, #ebcaab 100%);
+}
+
+.belmont-feature,
+.belmont-image-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.belmont-feature {
+  border: clamp(3px, .6vw, 8px) solid var(--belmont-espresso);
+  box-shadow: 0 16px 34px rgb(46 26 15 / 21%);
+  background: var(--belmont-espresso);
+}
+
+.belmont-feature-desktop {
+  aspect-ratio: 1.7;
+  border-radius: clamp(5px, .85vw, 12px);
+}
+
+.belmont-feature-mobile {
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 1 / 2.12;
+  border-radius: clamp(8px, 1.5vw, 22px);
+  transform: translate(-12%, 4%);
+}
+
+.belmont-feature img,
+.belmont-iteration-screen img,
+.belmont-menu-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.belmont-expand {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: clamp(25px, 3vw, 38px);
+  aspect-ratio: 1;
+  border: 1px solid rgb(90 52 28 / 20%);
+  border-radius: 50%;
+  color: var(--belmont-espresso);
+  background: var(--belmont-cream);
+  font-size: clamp(13px, 1.55vw, 18px);
+  line-height: 1;
+  transition: background 160ms ease, color 160ms ease;
+}
+.belmont-feature-desktop .belmont-expand { right: auto; left: 8px; }
+
+.belmont-feature:hover .belmont-expand,
+.belmont-image-link:hover .belmont-expand {
+  color: var(--belmont-cream);
+  background: var(--belmont-espresso);
+}
+
+.belmont-showcase figcaption,
+.belmont-figure figcaption {
+  margin-top: 10px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.belmont-facts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
+  padding-block: 24px;
+  margin-top: 32px;
+  border-block: 1px solid var(--rule);
+}
+
+.belmont-facts dt,
+.belmont-colors dd {
+  color: var(--secondary);
+  font-size: 12px;
+}
+
+.belmont-facts dd {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.belmont-section {
+  padding-block: clamp(44px, 6vw, 80px);
+  border-bottom: 1px solid var(--rule);
+}
+.belmont-section:first-child { padding-top: 0; }
+
+.belmont-section-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(22px, 5vw, 70px);
+  align-items: start;
+}
+
+.belmont-section h2 {
+  max-width: 17ch;
+  color: var(--belmont-espresso);
+  font: 400 clamp(32px, 4.2vw, 55px)/1.06 var(--font-display);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.belmont-section-lead p,
+.belmont-brief dd {
+  max-width: 62ch;
+  color: var(--secondary);
+  font-size: 16px;
+}
+
+.belmont-brief {
+  display: grid;
+  gap: 16px;
+}
+
+.belmont-brief > div + div {
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.belmont-brief dt {
+  margin-bottom: 4px;
+  color: var(--belmont-espresso);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.belmont-personas,
+.belmont-iterations,
+.belmont-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.belmont-personas li {
+  padding: 20px;
+  border-top: 2px solid var(--belmont-gold);
+  border-radius: 0 0 5px 5px;
+  background: var(--belmont-cream);
+}
+
+.belmont-personas h3 { margin: 0 0 6px; color: var(--belmont-espresso); font-size: 15px; line-height: 1.3; }
+.belmont-personas p { color: var(--belmont-brown); font-size: 14px; line-height: 1.5; }
+
+.belmont-moodboard { margin-top: 28px; }
+.belmont-moodboard img { width: 100%; border-radius: 6px; }
+.belmont-brand {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: end;
+  margin-top: 24px;
+}
+
+.belmont-colors { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.belmont-colors dt { color: var(--belmont-espresso); font-size: 13px; font-weight: 600; }
+.belmont-colors dt span {
+  display: block;
+  min-height: 44px;
+  margin-bottom: 7px;
+  border: 1px solid rgb(46 26 15 / 12%);
+  border-radius: 4px;
+  background: var(--swatch);
+}
+
+.belmont-brand p { color: var(--belmont-brown); font: 400 13px/1.6 Montserrat, var(--font); }
+.belmont-iteration-screen {
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--belmont-cream);
+}
+
+.belmont-flow { grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr); }
+.belmont-flow-stage {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  height: clamp(290px, 39vw, 450px);
+  padding: clamp(17px, 3vw, 36px);
+  border-radius: 6px;
+  background: var(--belmont-cream);
+}
+
+.belmont-menu-screen {
+  width: min(100%, 208px);
+  height: 100%;
+  min-height: 0;
+  border: 6px solid var(--belmont-espresso);
+  border-radius: 16px;
+  box-shadow: 0 5px 16px rgb(46 26 15 / 20%);
+}
+
+.belmont-menu-screen img { object-position: center 14%; }
+.belmont-form-screen { width: 100%; height: 100%; border-radius: 5px; }
+.belmont-form-screen img { width: 100%; height: 100%; object-fit: contain; }
+.belmont-flow figcaption strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--belmont-espresso);
+  font-size: 16px;
+}
+
+.belmont-flow figcaption span { display: block; max-width: 54ch; }
+.belmont-bottom { padding-block: 28px; }
+.belmont-bottom a:first-child { font-size: clamp(20px, 3vw, 28px); letter-spacing: -.04em; }
+.belmont-bottom a:last-child { color: var(--secondary); font-size: 13px; }
+.belmont-screen-dialog > img { max-height: none; }
+
+@media (max-width: 760px) {
+  .belmont-topline { padding-top: 20px; }
+  .belmont-intro,
+  .belmont-section-lead,
+  .belmont-brand { grid-template-columns: 1fr; gap: 14px; }
+  .belmont-intro { padding-block: 12px 25px; }
+  .belmont-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .belmont-personas,
+  .belmont-flow { grid-template-columns: 1fr; }
+  .belmont-iterations { gap: 8px; }
+  .belmont-iterations .belmont-expand { bottom: 4px; right: 4px; }
+  .belmont-flow-stage { height: clamp(260px, 67vw, 405px); }
+}
+
+@media (max-width: 440px) {
+  .belmont-stage { padding: 16px; }
+  .belmont-feature-mobile { transform: translate(-10%, 5%); }
+  .belmont-expand { right: 4px; bottom: 4px; }
+  .belmont-colors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .belmont-iterations { grid-template-columns: 1fr; gap: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .belmont-expand { transition: none; }
+}

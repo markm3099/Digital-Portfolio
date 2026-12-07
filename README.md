@@ -6,14 +6,17 @@ Run `node preview-server.cjs`, then open http://127.0.0.1:5501/.
 
 ## Files
 
-- `index.html`, `css/homepage.css`, `homepage.js`: Work homepage, portrait puzzle, project gallery and project-preview content.
+- `index.html`, `css/homepage.css`, `homepage.js`: Work homepage, morphing tool banner, project gallery and project-preview content.
 - `css/site.css`, `site.js`: shared scroll-aware navigation, compact social footer, mobile menu and modal lifecycle on all current pages. The Connect link is a filled button with a 28px border radius. Load `site.js` before page-specific JavaScript.
-- `about.html`, `css/about.css`: personal About page with Mark's supplied introduction, interactive portrait, résumé link and eight mixed-format photo placeholders. All navigation About links lead here.
-- `workbench.html`, `css/workbench.css`, `workbench.js`: WorkBench case study with iPhone and tablet mockups, original Figma screen exports, expanded-screen dialogs, and findings from three Maze studies. Linked from the Work card and its quick preview.
-- `portrait.js`, `css/portrait.css`: the same rectangular flip-to-word portrait on Work and About, including mouse, touch, keyboard and reduced-motion support.
+- `about.html`, `css/about.css`: personal About page with Mark's introduction, interactive portrait, résumé link and photo and video gallery. All navigation About links lead here.
+- `workbench.html`, `css/workbench.css`: WorkBench case study with iPhone and tablet mockups, original Figma screen exports, expanded-screen dialogs, and findings from three Maze studies. Linked from the Work card and its quick preview.
+- `belmont.html`, `css/belmont.css`, `assets/belmont/`: The Belmont case study with the selected moodboard, three homepage iterations, and desktop and mobile Figma exports. Linked from its Work card and quick preview.
+- `second-cup.html`, `css/second-cup.css`, `assets/second-cup/`: Second Cup motion design case study with the motion plan, all three original storyboard sheets, and the source storyboard PDF. Linked from its Work card and quick preview.
+- `case-study.js`: Highlights the current section in each case study’s table of contents.
+- `portrait.js`, `css/portrait.css`: About’s rectangular flip-to-word portrait, including mouse, touch, keyboard and reduced-motion support.
 - `creative-work.html`, `css/style.css`, `playground.js`: filterable Playground gallery with flip cards, an artwork overlay, and links to videos, websites, and the photography portfolio. The previous `script.js` is retained but no longer loaded by current pages.
 - `assets/images/mm-monogram.png`: unchanged MM logo.
-- `images/about-me.png`: existing photograph of Mark, identified as temporary. Replace `portraitImage` in `portrait.js` and the no-script images in `index.html` and `about.html` when the new photograph is ready.
+- `images/about-me.png`: existing photograph of Mark, identified as temporary. Replace `portraitImage` in `portrait.js` and the no-script image in `about.html` when the new photograph is ready.
 - Existing image originals and résumé are retained. Original E: files remain untouched. Prior homepage and README copies are in `archive/` for reference.
 
 ## Decisions and pending content
@@ -22,15 +25,15 @@ Navigation contracts to a small logo on downward scroll and returns on upward sc
 
 Inter leads the homepage; the six exact brand colours are preserved. The portrait is a complete 5:6 rectangle with a full 4 × 4 grid. All sixteen pieces reveal individual suggested personal/design keywords on mouse hover, touch or keyboard activation. A roving keyboard tab stop and arrow navigation avoid sixteen consecutive tab stops. Reduced motion uses a content swap instead of rotation.
 
-Featured order: WorkBench, Community Strides, Belmont, Second Cup. WorkBench now uses original Figma exports and its project navy colour; other covers remain labelled typographic placeholders. WorkBench is a school team project, with Mark's confirmed research contribution and ownership of the job-posting flow. His journey-map exploration is identified as an option the team did not select. No fabricated research, outcomes, metrics or media are included. Other projects' exact contributions, approved visuals and dates remain pending.
+Featured order: Community Strides, Second Cup, WorkBench, The Belmont. WorkBench and The Belmont use original Figma exports. WorkBench is a school team project, with Mark's confirmed research contribution and ownership of the job-posting flow. His journey-map exploration is identified as an option the team did not select. The Belmont case study covers Mark’s visual direction and wireframes through design handoff. Community Strides uses a typographic cover. The Second Cup thumbnail uses original project artwork and a three-second excerpt from the animation draft.
 
-Native modal dialogs support focus containment, Escape/close/backdrop dismissal, focus restoration, scroll locking and preserved scroll position. WorkBench's case-study action is enabled and its preview uses the tablet export. Other case-study actions remain disabled until real dedicated destinations exist. Assign `caseStudyUrl` to the relevant project in `homepage.js` when available.
+Native modal dialogs support focus containment, Escape/close/backdrop dismissal, focus restoration, scroll locking and preserved scroll position. WorkBench, The Belmont, and Second Cup previews link to their case studies. The case studies share the image expansion behavior in `site.js`.
 
 About uses Mark's supplied personal copy, covering his design interests, background in the Philippines, hobbies and training goals. The previous approach and discipline sections have been removed. Its shared interactive portrait remains labelled temporary. Former homepage `#about` links redirect to the new page. Playground keeps its existing content. Connect provisionally uses the existing email. Email, LinkedIn and Instagram are retained from source; GitHub is omitted until its exact profile is confirmed.
 
-Below the About introduction, the personal gallery has eight editable captions and a mix of portrait and landscape placeholders. Replace each `.photo-placeholder` div with a real image using `loading="lazy"` and descriptive alt text. The gallery's images preserve their intrinsic proportions; column layout adapts from four columns on desktop to two on mobile.
+Below the About introduction, the gallery shows captioned photos and clips from `images-aboutme/`. The site uses web copies in `assets/about/`, with responsive WebP images and MP4 clips that play muted when visible unless reduced motion is enabled. The gallery uses four columns on desktop, three on tablet and two on mobile.
 
-The final photograph, keyword selection, other projects' exports and Second Cup animation remain pending. WorkBench source notes and frame IDs are in `assets/workbench/README.md`. The case study covers job posting, recommendations and worker search from the Maze reports. Integrate actual project videos with posters, reduced-motion fallback and offscreen playback management when media are available.
+The final photograph, keyword selection, other projects' exports and the finished Second Cup video remain pending. WorkBench source notes and frame IDs are in `assets/workbench/README.md`. The case study covers job posting, recommendations and worker search from the Maze reports. Integrate actual project videos with posters, reduced-motion fallback and offscreen playback management when media are available.
 
 ## Verification — 26 November 2026
 
